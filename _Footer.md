@@ -1,0 +1,1 @@
+TalntFlow AI v1.0.0 · [Live demo](https://talntflow-ai.vercel.app) · [Report an issue](https://github.com/JawadulHadi/talnt-flow-ai/issues/new/choose) · [MIT License](https://github.com/JawadulHadi/talnt-flow-ai/blob/main/LICENSE)
